@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:03,000
+STM32 EEPROM emulation | Simulation startup
+
+2
+00:00:03,000 --> 00:00:09,000
+Increase the counter without saving.
+
+3
+00:00:09,000 --> 00:00:15,000
+Reset: the unsaved value returns to zero.
+
+4
+00:00:15,000 --> 00:00:20,000
+Set the counter to 5.
+
+5
+00:00:20,000 --> 00:00:23,000
+Press SAVE to store the value.
+
+6
+00:00:23,000 --> 00:00:27,000
+Reset: the stored value of 5 is restored.
+
+7
+00:00:27,000 --> 00:00:32,000
+Change the counter again, without saving.
+
+8
+00:00:32,000 --> 00:00:36,133
+Reset: the last saved value (5) is restored.
