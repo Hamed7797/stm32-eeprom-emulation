@@ -2,6 +2,15 @@
 
 An Embedded C portfolio project by **Hamed Rahimi**. A 16×2 LCD shows a counter, and a dedicated SAVE button commits the count to the last 1 KiB of internal Flash on an STM32F103C8T6. The Proteus recording shows which changes survive a simulated reset.
 
+## Explore the firmware
+
+| Engineering question | Source |
+| --- | --- |
+| What happens when SAVE is pressed or the MCU resets? | [Application logic](Firmware/Core/Src/main.c) |
+| How does the linker keep code out of the storage page? | [STM32F103C8 linker script](Firmware/STM32F103C8TX_FLASH.ld) |
+| Which page and RAM mirror size does this project use? | [EEPROM configuration](Firmware/eeprom/eeConfig.h) |
+| How are staged bytes written to Flash? | [EEPROM driver](Firmware/eeprom/ee.c) |
+
 ## Download and run the demo
 
 [Download the complete STM32CubeIDE project and Proteus demo](stm32-eeprom-emulation-v1.0.0.zip) · [Watch the captioned simulation](stm32-eeprom-demo.mp4)
